@@ -1,0 +1,34 @@
+
+// Portfolio Website JavaScript
+
+// Welcome message
+window.addEventListener("load", function () {
+    console.log("Welcome to Poojith Kumar's Portfolio!");
+});
+
+// Navigation click message
+const navLinks = document.querySelectorAll("nav a");
+
+navLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+        console.log("Navigating to: " + link.textContent);
+    });
+});
+
+// Contact button interaction
+const contactButton = document.querySelector(".btn");
+
+if (contactButton) {
+    contactButton.addEventListener("click", function () {
+        console.log("Thank you for visiting my portfolio!");
+    });
+}
+
+// Skills interaction
+const skills = document.querySelectorAll(".skills div");
+
+skills.forEach(function (skill) {
+    skill.addEventListener("click", function () {
+        alert("My skill: " + skill.textContent);
+    });
+});
